@@ -1,0 +1,4 @@
+// Physical values are pixels per fixed tick, not pixels per second.
+export const CONFIG = Object.freeze({WIDTH:1280,HEIGHT:720,HZ:60,STEP:1/60,MAX_FRAME:0.25,PLAYER_SIZE:32,MOVE_SPEED:4,JUMP_SPEED:-12,GRAVITY:0.6,COYOTE:0.08,JUMP_BUFFER:0.1,CAMERA_SMOOTHING:7,COLORS:Object.freeze({background:'#0A0A1A',player:'#FFFFFF',platform:'#161B35',accent:'#00E5FF'})});
+
+export const ATTENTION=Object.freeze({RADIUS:300,MATERIALIZATION_RADIUS:150,HEADS:Object.freeze(['MATTER','MEMORY']),COLORS:Object.freeze({MATTER:'#00E5FF',MEMORY:'#A855F7'}),SOLID_COLOR:'#FF00CC',PARTICLE_COUNT:48,SWITCH_DURATION:0.3,MAX_CORRECTION:64});
